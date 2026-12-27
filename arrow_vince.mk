@@ -10,6 +10,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/product_launched_with_n_mr1.mk)
 
 # Inherit some common ArrowOS-HK stuff.
+DEVICE_MAINTAINER := RahmatSobrian
+DEVICE_MAINTAINER_LINK := https://t.me/rahmatsobrian
 $(call inherit-product, vendor/arrow/config/common.mk)
 
 # Inherit from vince device
