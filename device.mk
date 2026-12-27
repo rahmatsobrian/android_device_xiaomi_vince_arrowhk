@@ -6,6 +6,7 @@
 
 # Platform
 TARGET_BOARD_PLATFORM := msm8953
+TARGET_KERNEL_VERSION := 4.19
 
 # Inherit from mithorium-common
 $(call inherit-product, device/xiaomi/mithorium-common/mithorium.mk)
